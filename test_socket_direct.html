@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Direct Socket.IO Test</title>
+    <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+</head>
+<body>
+    <h1>Direct Socket.IO Connection Test</h1>
+    <div id="status">Testing connection...</div>
+    <div id="logs"></div>
+
+    <script>
+        const logs = document.getElementById('logs');
+        const status = document.getElementById('status');
+        
+        function log(message) {
+            console.log(message);
+            logs.innerHTML += '<div>' + new Date().toLocaleTimeString() + ': ' + message + '</div>';
+        }
+
+        log('🔌 Attempting to connect to Socket.IO server...');
+        
+        // Test without authentication first
+        const socket = io("http://localhost:5001", {
+            transports: ['polling', 'websocket'],
+            timeout: 5000
+        });
+
+        socket.on('connect', () => {
+            status.innerHTML = '✅ Connected to Socket.IO server (no auth)';
+            log('✅ Socket.IO connection successful!');
+            log('Session ID: ' + socket.id);
+        });
+
+        socket.on('connect_error', (error) => {
+            status.innerHTML = '❌ Connection failed: ' + error.message;
+            log('❌ Connection error: ' + error.message);
+            log('Error type: ' + error.type);
+            log('Error description: ' + error.description);
+        });
+
+        socket.on('disconnect', (reason) => {
+            status.innerHTML = '🔌 Disconnected: ' + reason;
+            log('🔌 Disconnected: ' + reason);
+        });
+
+        // Test connection timeout
+        setTimeout(() => {
+            if (!socket.connected) {
+                status.innerHTML = '⏰ Connection timeout - Socket.IO server may not be running';
+                log('⏰ Connection timeout after 10 seconds');
+            }
+        }, 10000);
+    </script>
+</body>
+</html>

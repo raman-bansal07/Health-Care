@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>medChat - Medical Assistant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f7fa;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            margin-top: 0.5rem;
+        }
+        
+        .chat-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            max-width: 800px;
+            margin: 0 auto;
+            width: 100%;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .messages {
+            flex: 1;
+            padding: 1rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .message {
+            max-width: 80%;
+            padding: 1rem;
+            border-radius: 12px;
+            line-height: 1.5;
+        }
+        
+        .message.user {
+            background: #667eea;
+            color: white;
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+        
+        .message.bot {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+        }
+        
+        .message.bot h3 {
+            color: #495057;
+            margin-bottom: 0.5rem;
+        }
+        
+        .message.bot ul {
+            margin: 0.5rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .message.bot li {
+            margin: 0.25rem 0;
+        }
+        
+        .typing {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .typing-dots {
+            display: flex;
+            gap: 4px;
+        }
+        
+        .typing-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #6c757d;
+            animation: typing 1.4s infinite ease-in-out;
+        }
+        
+        .typing-dots span:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dots span:nth-child(2) { animation-delay: -0.16s; }
+        
+        @keyframes typing {
+            0%, 80%, 100% { transform: scale(0.8); opacity: 0.5; }
+            40% { transform: scale(1); opacity: 1; }
+        }
+        
+        .input-container {
+            padding: 1rem;
+            border-top: 1px solid #e9ecef;
+            display: flex;
+            gap: 0.5rem;
+        }
+        
+        .input-container input {
+            flex: 1;
+            padding: 0.75rem;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+        }
+        
+        .input-container input:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        
+        .input-container button {
+            padding: 0.75rem 1.5rem;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+        
+        .input-container button:hover {
+            background: #5a6fd8;
+        }
+        
+        .input-container button:disabled {
+            background: #6c757d;
+            cursor: not-allowed;
+        }
+        
+        .status {
+            padding: 0.5rem 1rem;
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            margin: 1rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        
+        .status.error {
+            background: #f8d7da;
+            border-left-color: #dc3545;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🏥 medChat - Medical Assistant</h1>
+        <p>AI-powered medical consultation and symptom assessment</p>
+    </div>
+    
+    <div class="chat-container">
+        <div id="status" class="status">
+            Connecting to medChat...
+        </div>
+        
+        <div class="messages" id="messages">
+            <div class="message bot">
+                <h3>👋 Hello! I'm Dr. medChat</h3>
+                <p>I'm your AI medical assistant powered by advanced medical knowledge. I can help you with:</p>
+                <ul>
+                    <li>🩺 Comprehensive symptom assessment with intelligent follow-up questions</li>
+                    <li>📋 Medical condition information from specialized medical databases</li>
+                    <li>💊 Age-appropriate health guidance and recommendations</li>
+                    <li>🔍 Evidence-based medical references and sources</li>
+                </ul>
+                <p>Just tell me how you're feeling, and I'll guide you through a proper medical assessment!</p>
+                <p><small>⚠️ <strong>Important:</strong> This is for informational purposes only. Always consult a healthcare professional for proper diagnosis and treatment.</small></p>
+            </div>
+        </div>
+        
+        <div class="input-container">
+            <input type="text" id="messageInput" placeholder="Type your health question here..." disabled>
+            <button id="sendButton" onclick="sendMessage()" disabled>Send</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+    <script>
+        const messagesDiv = document.getElementById('messages');
+        const messageInput = document.getElementById('messageInput');
+        const sendButton = document.getElementById('sendButton');
+        const statusDiv = document.getElementById('status');
+        
+        let socket = null;
+        let isConnected = false;
+        
+        function updateStatus(message, isError = false) {
+            statusDiv.textContent = message;
+            statusDiv.className = isError ? 'status error' : 'status';
+        }
+        
+        function addMessage(content, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}`;
+            
+            if (typeof content === 'string') {
+                // Convert markdown-like formatting to HTML
+                content = content
+                    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                    .replace(/\*(.*?)\*/g, '<em>$1</em>')
+                    .replace(/\n/g, '<br>');
+            }
+            
+            messageDiv.innerHTML = content;
+            messagesDiv.appendChild(messageDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        
+        function showTyping() {
+            const typingDiv = document.createElement('div');
+            typingDiv.className = 'message typing';
+            typingDiv.id = 'typing';
+            typingDiv.innerHTML = `
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>medChat is thinking...</span>
+            `;
+            messagesDiv.appendChild(typingDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        
+        function hideTyping() {
+            const typingDiv = document.getElementById('typing');
+            if (typingDiv) {
+                typingDiv.remove();
+            }
+        }
+        
+        function connectToServer() {
+            updateStatus('Connecting to medChat server...');
+            
+            socket = io('http://localhost:5001', {
+                transports: ['polling', 'websocket'],
+                timeout: 10000
+            });
+            
+            socket.on('connect', () => {
+                console.log('✅ Connected to medChat server');
+                isConnected = true;
+                updateStatus('✅ Connected to medChat - Ready to help!');
+                messageInput.disabled = false;
+                sendButton.disabled = false;
+                messageInput.focus();
+            });
+            
+            socket.on('connect_error', (error) => {
+                console.error('❌ Connection failed:', error);
+                isConnected = false;
+                updateStatus('❌ Failed to connect to medChat server', true);
+            });
+            
+            socket.on('disconnect', (reason) => {
+                console.log('🔌 Disconnected:', reason);
+                isConnected = false;
+                updateStatus('🔌 Disconnected from server', true);
+                messageInput.disabled = true;
+                sendButton.disabled = true;
+            });
+            
+            socket.on('bot_response', (data) => {
+                hideTyping();
+                console.log('🤖 Received response:', data);
+                
+                let message = data.message || data;
+                if (data.sources && data.sources.length > 0) {
+                    message += '<br><br><small><strong>📚 Medical References:</strong><br>' + 
+                              data.sources.map(source => `• ${source}`).join('<br>') + '</small>';
+                }
+                
+                addMessage(message, 'bot');
+                messageInput.disabled = false;
+                sendButton.disabled = false;
+                messageInput.focus();
+            });
+            
+            socket.on('error', (data) => {
+                hideTyping();
+                console.error('⚠️ Server error:', data);
+                addMessage('Sorry, I encountered an error. Please try again.', 'bot');
+                messageInput.disabled = false;
+                sendButton.disabled = false;
+            });
+        }
+        
+        function sendMessage() {
+            const message = messageInput.value.trim();
+            if (!message || !isConnected) return;
+            
+            // Add user message
+            addMessage(message, 'user');
+            
+            // Clear input and disable
+            messageInput.value = '';
+            messageInput.disabled = true;
+            sendButton.disabled = true;
+            
+            // Show typing indicator
+            showTyping();
+            
+            // Send to server
+            socket.emit('user_input', { text: message });
+        }
+        
+        // Enter key to send
+        messageInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+        
+        // Connect on page load
+        connectToServer();
+    </script>
+</body>
+</html>

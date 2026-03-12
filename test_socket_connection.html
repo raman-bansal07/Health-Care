@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Socket.IO Connection Test</title>
+    <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+</head>
+<body>
+    <h1>Socket.IO Connection Test</h1>
+    <div id="status">Connecting...</div>
+    <button onclick="sendTest()">Send Test Message</button>
+    <div id="messages"></div>
+
+    <script>
+        // Use a dummy token for testing
+        const testToken = 'test-token';
+        
+        const socket = io("http://localhost:5001", {
+            auth: {
+                token: testToken
+            }
+        });
+
+        const statusDiv = document.getElementById('status');
+        const messagesDiv = document.getElementById('messages');
+
+        socket.on('connect', () => {
+            statusDiv.innerHTML = '✅ Connected to Socket.IO server';
+            console.log('Connected to server');
+        });
+
+        socket.on('connect_error', (error) => {
+            statusDiv.innerHTML = '❌ Connection failed: ' + error.message;
+            console.error('Connection error:', error);
+        });
+
+        socket.on('connection_success', (data) => {
+            messagesDiv.innerHTML += '<div>✅ ' + data.message + '</div>';
+        });
+
+        socket.on('error', (data) => {
+            messagesDiv.innerHTML += '<div>❌ Error: ' + data.message + '</div>';
+        });
+
+        socket.on('bot_response', (data) => {
+            messagesDiv.innerHTML += '<div>🤖 Bot: ' + data.message + '</div>';
+        });
+
+        function sendTest() {
+            socket.emit('user_input', {text: 'test message'});
+            messagesDiv.innerHTML += '<div>📤 Sent: test message</div>';
+        }
+    </script>
+</body>
+</html>

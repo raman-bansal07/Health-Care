@@ -1,0 +1,46 @@
+# # Virtual Environments
+# /healthcare_env
+# medChat/medchat-env/
+# venv/
+# env/
+# ENV/
+
+# # Python Cache
+# __pycache__/
+# *.py[cod]
+# *$py.class
+# *.so
+
+# # Database files
+# *.db
+# *.sqlite
+# *.sqlite3
+# backend/instance/
+
+# # Environment variables
+# .env
+# medChat/.env
+
+# # IDE files
+# .vscode/
+# .idea/
+# *.swp
+# *.swo
+
+# # OS files
+# .DS_Store
+# Thumbs.db
+
+# # Logs
+# *.log
+
+# # Chat history (optional - you might want to keep this)
+# chat_history.json
+# medChat/chat_history.json
+
+# # Test files (optional)
+# test_*.html
+# debug_*.html
+
+# # FAISS index (large files - optional)
+# medChat/medical_faiss_index/

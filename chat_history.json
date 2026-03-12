@@ -1,0 +1,438 @@
+[
+  {
+    "session_start": "2025-08-07T17:37:05.358848",
+    "session_end": "2025-08-07T17:37:05.358848",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T17:37:05.358848",
+        "user": "hello",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T17:37:05.359848",
+    "session_end": "2025-08-07T17:37:05.359848",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T17:37:05.359848",
+        "user": "hello",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T17:37:15.131846",
+    "session_end": "2025-08-07T17:39:05.375234",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T17:37:15.131846",
+        "user": "i got some fever last night",
+        "bot": "Oh no! Having a fever can be quite uncomfortable 😟 I'd like to help you figure out what might be going on.\n\nFirst, may I ask how old you are? This helps me provide more accurate guidance. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T17:37:23.358548",
+        "user": "18",
+        "bot": "Thank you! Now, besides the fever, are you experiencing any other symptoms? \n\nFor example: nausea, dizziness, fatigue, body aches, or anything else that feels unusual? Please describe them. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T17:38:52.507519",
+        "user": "some body aches",
+        "bot": "I see, thank you for that information. Now, to better assess your condition, I'd like to know about some vital signs:\n\n• What's your current temperature (if you've measured it)?\n\nPlease share whatever information you have available. If you haven't measured something, just let me know! 📊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T17:39:05.375234",
+    "session_end": "2025-08-07T17:39:05.375234",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T17:39:05.375234",
+        "user": "100F",
+        "bot": "Thank you for providing all that information! 😊\nBased on your symptoms and the details you've shared, here's my assessment:\n\n**Most likely condition: Typhoid Fever**\n📋 Systemic bacterial infection caused by Salmonella Typhi, transmitted via contaminated food/water, characterized by prolonged fever and gastrointestinal symptoms.\n\n**My recommendations:**\n\n**Other possibilities to consider:**\n• **Yellow Fever**: Viral hemorrhagic disease transmitted by infected mosquitoes, causing liver damage, jaundice, and bl...\n\n💡 **Please remember:** This is an initial assessment based on the information provided. I strongly recommend consulting with a healthcare professional for proper examination and definitive diagnosis.",
+        "sources": [
+          "Typhoid Fever",
+          "Yellow Fever",
+          "Chikungunya"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:04:31.240498",
+    "session_end": "2025-08-07T18:04:31.240498",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:04:31.240498",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:04:31.242992",
+    "session_end": "2025-08-07T18:04:31.242992",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:04:31.242992",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:04:43.150595",
+    "session_end": "2025-08-07T18:04:43.150595",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:04:43.150595",
+        "user": "i love you",
+        "bot": "Here's what I found about that:\n\n**Vitiligo**\n📋 Autoimmune disorder causing destruction of melanocytes resulting in depigmented macules/patches.\n\n💡 If you have specific symptoms, I'd be happy to help assess them step by step!",
+        "sources": [
+          "Vitiligo",
+          "Oppositional Defiant Disorder (ODD)",
+          "Body Dysmorphic Disorder"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:06:12.432336",
+    "session_end": "2025-08-07T18:06:12.432336",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:06:12.432336",
+        "user": "history\\nexit",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:06:12.432336",
+    "session_end": "2025-08-07T18:06:12.432336",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:06:12.432336",
+        "user": "history\\nexit",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:08:31.011153",
+    "session_end": "2025-08-07T18:08:31.011153",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:08:31.011153",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:08:31.011153",
+    "session_end": "2025-08-07T18:08:31.011153",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:08:31.011153",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:08:39.706466",
+    "session_end": "2025-08-07T18:09:00.128157",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:08:39.706466",
+        "user": "i got some fever",
+        "bot": "Oh no! Having a fever can be quite uncomfortable 😟 I'd like to help you figure out what might be going on.\n\nFirst, may I ask how old you are? This helps me provide more accurate guidance. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T18:08:44.209121",
+        "user": "18",
+        "bot": "Thank you! Now, besides the fever, are you experiencing any other symptoms? \n\nFor example: nausea, dizziness, fatigue, body aches, or anything else that feels unusual? Please describe them. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T18:08:52.183741",
+        "user": "some headache",
+        "bot": "I see, thank you for that information. Now, to better assess your condition, I'd like to know about some vital signs:\n\n• What's your current temperature (if you've measured it)?\n• Do you know your blood pressure reading?\n\nPlease share whatever information you have available. If you haven't measured something, just let me know! 📊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:09:00.129212",
+    "session_end": "2025-08-07T18:09:00.129212",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:09:00.129212",
+        "user": "100F",
+        "bot": "Thank you for providing all that information! 😊\nBased on your symptoms and the details you've shared, here's my comprehensive assessment:\n\n📊 **Information Summary:**\n• Age: 18 years old\n• Primary symptom: Fever\n• Additional symptoms: Headache, Ache\n• Temperature: 100\n\n🎯 **Most Likely Condition: Yellow Fever**\n📋 **Description:** Viral hemorrhagic disease transmitted by infected mosquitoes, causing liver damage, jaundice, and bleeding disorders.\n\n🔍 **Common Symptoms of Yellow Fever:**\n• Fever â‰¥38Â\n• Jaundice\n• Headache\n• myalgia\n• bleeding diathesis\n• vomiting\n• {'children': ['Milder symptoms with rare hemorrhagic phase']\n• 'elderly': ['Severe hepatic failure and renal impairment']}\n\n👨‍💼 **For adults (18-65):** Standard treatment protocols apply. Monitor symptoms closely.\n\n💊 **My Detailed Recommendations for Yellow Fever:**\n• Rest and stay hydrated\n• Monitor symptoms closely\n• Avoid strenuous activities\n\n🔄 **Other Possible Conditions to Consider:**\n\n**1. Migraine**\n📋 Primary headache disorder characterized by recurrent attacks of moderate-severe headache with specific features.\n🔍 Key symptoms: â‰¥5 attacks lasting 4-72hr, Unilateral pain, Pulsating quality, Nausea/vomiting\n\n**2. Meningitis**\n📋 Inflammation of meninges from infection (bacterial/viral/fungal) or non-infectious causes.\n🔍 Key symptoms: Headache, Fever, Nuchal rigidity, Photophobia\n\n📋 **Recommended Next Steps:**\n1. **Consult a Healthcare Professional** - This assessment should be confirmed by a doctor\n2. **Monitor Symptoms** - Keep track of any changes or new symptoms\n3. **Follow Treatment Plan** - If diagnosed, follow your doctor's treatment recommendations\n4. **Return if Symptoms Worsen** - Don't hesitate to seek immediate care if condition deteriorates\n\n🚨 **Seek Emergency Care Immediately If:**\n• Difficulty breathing or shortness of breath\n• Chest pain or pressure\n• High fever (over 103°F/39.4°C)\n• Severe dehydration\n• Loss of consciousness or confusion\n• Severe or worsening symptoms\n\n⚠️ **Important Medical Disclaimer:**\nThis is an AI-generated assessment based on the symptoms you've described. It is NOT a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for:\n• Proper medical examination\n• Accurate diagnosis\n• Appropriate treatment plan\n• Follow-up care\n\n💙 **Take care of yourself, and I hope you feel better soon!**",
+        "sources": [
+          "Yellow Fever",
+          "Migraine",
+          "Meningitis"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:13:12.289430",
+    "session_end": "2025-08-07T18:13:12.289430",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:13:12.289430",
+        "user": "what is my age",
+        "bot": "Here's what I found about that:\n\n**Scoliosis**\n📋 Abnormal lateral spinal curvature >10Â° with rotation.\n\n💡 If you have specific symptoms, I'd be happy to help assess them step by step!",
+        "sources": [
+          "Scoliosis",
+          "Antisocial Personality Disorder",
+          "Bronchopulmonary Dysplasia"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:15:51.196049",
+    "session_end": "2025-08-07T18:15:51.196049",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:15:51.196049",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:15:51.196563",
+    "session_end": "2025-08-07T18:15:51.196563",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:15:51.196563",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:15:59.931942",
+    "session_end": "2025-08-07T18:16:23.163237",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:15:59.931942",
+        "user": "i got some fever",
+        "bot": "Oh no! Having a fever can be quite uncomfortable 😟 I'd like to help you figure out what might be going on.\n\nFirst, may I ask how old you are? This helps me provide more accurate guidance. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T18:16:05.667170",
+        "user": "18",
+        "bot": "Thank you! Now, besides the fever, are you experiencing any other symptoms? \n\nFor example: nausea, dizziness, fatigue, body aches, or anything else that feels unusual? Please describe them. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T18:16:18.317843",
+        "user": "no",
+        "bot": "I see, thank you for that information. Now, to better assess your condition, I'd like to know about some vital signs:\n\n• What's your current temperature (if you've measured it)?\n\nPlease share whatever information you have available. If you haven't measured something, just let me know! 📊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:16:23.165181",
+    "session_end": "2025-08-07T18:16:23.165181",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:16:23.165181",
+        "user": "100F",
+        "bot": "Thank you for providing all that information! 😊\nBased on your symptoms and the details you've shared, here's my comprehensive assessment:\n\n📊 **Information Summary:**\n• Age: 18 years old\n• Primary symptom: Fever\n• Temperature: 100\n\n🎯 **Most Likely Condition: Yellow Fever**\n📋 **Description:** Viral hemorrhagic disease transmitted by infected mosquitoes, causing liver damage, jaundice, and bleeding disorders.\n\n🔍 **Common Symptoms of Yellow Fever:**\n• Fever â‰¥38Â\n• Jaundice\n• Headache\n• myalgia\n• bleeding diathesis\n• vomiting\n• {'children': ['Milder symptoms with rare hemorrhagic phase']\n• 'elderly': ['Severe hepatic failure and renal impairment']}\n\n👨‍💼 **For adults (18-65):** Standard treatment protocols apply. Monitor symptoms closely.\n\n💊 **My Detailed Recommendations for Yellow Fever:**\n• Rest and stay hydrated\n• Monitor symptoms closely\n• Avoid strenuous activities\n\n🔄 **Other Possible Conditions to Consider:**\n\n**1. Typhoid Fever**\n📋 Systemic bacterial infection caused by Salmonella Typhi, transmitted via contaminated food/water, characterized by prolonged fever and gastrointestinal symptoms.\n🔍 Key symptoms: Sustained high fever (103-104Â), Abdominal pain, Headache, Rose spots (trunk rash)\n\n**2. Ebola Virus Disease**\n📋 Severe, often fatal hemorrhagic fever caused by Ebola virus, with human-to-human transmission via bodily fluids.\n🔍 Key symptoms: Fever + contact with EVD case/endemic area, Severe headache, Myalgia, Vomiting/diarrhea\n\n📋 **Recommended Next Steps:**\n1. **Consult a Healthcare Professional** - This assessment should be confirmed by a doctor\n2. **Monitor Symptoms** - Keep track of any changes or new symptoms\n3. **Follow Treatment Plan** - If diagnosed, follow your doctor's treatment recommendations\n4. **Return if Symptoms Worsen** - Don't hesitate to seek immediate care if condition deteriorates\n\n🚨 **Seek Emergency Care Immediately If:**\n• Difficulty breathing or shortness of breath\n• Chest pain or pressure\n• High fever (over 103°F/39.4°C)\n• Severe dehydration\n• Loss of consciousness or confusion\n• Severe or worsening symptoms\n\n⚠️ **Important Medical Disclaimer:**\nThis is an AI-generated assessment based on the symptoms you've described. It is NOT a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for:\n• Proper medical examination\n• Accurate diagnosis\n• Appropriate treatment plan\n• Follow-up care\n\n💙 **Take care of yourself, and I hope you feel better soon!**",
+        "sources": [
+          "Yellow Fever",
+          "Typhoid Fever",
+          "Ebola Virus Disease"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:16:38.330581",
+    "session_end": "2025-08-07T18:16:38.330581",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:16:38.330581",
+        "user": "can you tell mme my age",
+        "bot": "I don't have your age in my records yet. If you'd like to share it, it helps me provide more accurate medical guidance! 😊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:16:38.331581",
+    "session_end": "2025-08-07T18:16:38.332581",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:16:38.331581",
+        "user": "can you tell mme my age",
+        "bot": "I don't have your age in my records yet. If you'd like to share it, it helps me provide more accurate medical guidance! 😊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:18:13.884295",
+    "session_end": "2025-08-07T18:18:33.090812",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:18:13.884295",
+        "user": "got some fever",
+        "bot": "Oh no! Having a fever can be quite uncomfortable 😟 I'd like to help you figure out what might be going on.\n\nFirst, may I ask how old you are? This helps me provide more accurate guidance. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T18:18:25.300723",
+        "user": "18",
+        "bot": "Thank you! Now, besides the fever, are you experiencing any other symptoms? \n\nFor example: nausea, dizziness, fatigue, body aches, or anything else that feels unusual? Please describe them. 🤔",
+        "sources": []
+      },
+      {
+        "timestamp": "2025-08-07T18:18:27.415912",
+        "user": "no",
+        "bot": "I see, thank you for that information. Now, to better assess your condition, I'd like to know about some vital signs:\n\n• What's your current temperature (if you've measured it)?\n\nPlease share whatever information you have available. If you haven't measured something, just let me know! 📊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:18:33.092766",
+    "session_end": "2025-08-07T18:18:33.092766",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:18:33.092766",
+        "user": "100F",
+        "bot": "Thank you for providing all that information! 😊\nBased on your symptoms and the details you've shared, here's my comprehensive assessment:\n\n📊 **Information Summary:**\n• Age: 18 years old\n• Primary symptom: Fever\n• Temperature: 100\n\n🎯 **Most Likely Condition: Yellow Fever**\n📋 **Description:** Viral hemorrhagic disease transmitted by infected mosquitoes, causing liver damage, jaundice, and bleeding disorders.\n\n🔍 **Common Symptoms of Yellow Fever:**\n• Fever â‰¥38Â\n• Jaundice\n• Headache\n• myalgia\n• bleeding diathesis\n• vomiting\n• {'children': ['Milder symptoms with rare hemorrhagic phase']\n• 'elderly': ['Severe hepatic failure and renal impairment']}\n\n👨‍💼 **For adults (18-65):** Standard treatment protocols apply. Monitor symptoms closely.\n\n💊 **My Detailed Recommendations for Yellow Fever:**\n• Rest and stay hydrated\n• Monitor symptoms closely\n• Avoid strenuous activities\n\n🔄 **Other Possible Conditions to Consider:**\n\n**1. Typhoid Fever**\n📋 Systemic bacterial infection caused by Salmonella Typhi, transmitted via contaminated food/water, characterized by prolonged fever and gastrointestinal symptoms.\n🔍 Key symptoms: Sustained high fever (103-104Â), Abdominal pain, Headache, Rose spots (trunk rash)\n\n**2. Ebola Virus Disease**\n📋 Severe, often fatal hemorrhagic fever caused by Ebola virus, with human-to-human transmission via bodily fluids.\n🔍 Key symptoms: Fever + contact with EVD case/endemic area, Severe headache, Myalgia, Vomiting/diarrhea\n\n📋 **Recommended Next Steps:**\n1. **Consult a Healthcare Professional** - This assessment should be confirmed by a doctor\n2. **Monitor Symptoms** - Keep track of any changes or new symptoms\n3. **Follow Treatment Plan** - If diagnosed, follow your doctor's treatment recommendations\n4. **Return if Symptoms Worsen** - Don't hesitate to seek immediate care if condition deteriorates\n\n🚨 **Seek Emergency Care Immediately If:**\n• Difficulty breathing or shortness of breath\n• Chest pain or pressure\n• High fever (over 103°F/39.4°C)\n• Severe dehydration\n• Loss of consciousness or confusion\n• Severe or worsening symptoms\n\n⚠️ **Important Medical Disclaimer:**\nThis is an AI-generated assessment based on the symptoms you've described. It is NOT a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for:\n• Proper medical examination\n• Accurate diagnosis\n• Appropriate treatment plan\n• Follow-up care\n\n💙 **Take care of yourself, and I hope you feel better soon!**",
+        "sources": [
+          "Yellow Fever",
+          "Typhoid Fever",
+          "Ebola Virus Disease"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:18:46.584296",
+    "session_end": "2025-08-07T18:18:46.584296",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:18:46.584296",
+        "user": "can you tell me my age",
+        "bot": "I don't have your age in my records yet. If you'd like to share it, it helps me provide more accurate medical guidance! 😊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:18:46.586297",
+    "session_end": "2025-08-07T18:18:46.586297",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:18:46.586297",
+        "user": "can you tell me my age",
+        "bot": "I don't have your age in my records yet. If you'd like to share it, it helps me provide more accurate medical guidance! 😊",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-07T18:18:58.865786",
+    "session_end": "2025-08-07T18:18:58.865786",
+    "conversation": [
+      {
+        "timestamp": "2025-08-07T18:18:58.865786",
+        "user": "can you tell me my symptomps",
+        "bot": "Here's what I found about that:\n\n**Migraine**\n📋 Primary headache disorder characterized by recurrent attacks of moderate-severe headache with specific features.\n\n💡 If you have specific symptoms, I'd be happy to help assess them step by step!",
+        "sources": [
+          "Migraine",
+          "Tension Headaches",
+          "Gastroesophageal Reflux Disease (GERD)"
+        ]
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-09T15:11:02.296740",
+    "session_end": "2025-08-09T15:11:02.296740",
+    "conversation": [
+      {
+        "timestamp": "2025-08-09T15:11:02.296740",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. I remember you're 18 years old. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-09T15:11:02.298976",
+    "session_end": "2025-08-09T15:11:02.298976",
+    "conversation": [
+      {
+        "timestamp": "2025-08-09T15:11:02.298976",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. I remember you're 18 years old. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-09T16:59:02.845208",
+    "session_end": "2025-08-09T16:59:02.845208",
+    "conversation": [
+      {
+        "timestamp": "2025-08-09T16:59:02.845208",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-11T16:36:04.411965",
+    "session_end": "2025-08-11T16:36:04.411965",
+    "conversation": [
+      {
+        "timestamp": "2025-08-11T16:36:04.411965",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "session_start": "2025-08-11T17:05:45.816917",
+    "session_end": "2025-08-11T17:05:45.816917",
+    "conversation": [
+      {
+        "timestamp": "2025-08-11T17:05:45.816917",
+        "user": "hi",
+        "bot": "Hello! 😊 I'm your medical assistant. How are you feeling today? If you have any symptoms or health concerns, I'm here to help!",
+        "sources": []
+      }
+    ]
+  }
+]
